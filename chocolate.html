@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chocolate Day 🍫</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-day page-chocolate">
+  <div id="chocolate-boxes" class="day-bg-animation"></div>
+  <div id="sparkles-container" class="day-bg-animation"></div>
+  <main class="day-hero">
+    <h1 class="day-title enter-anim">Chocolate Day Happy 🍫</h1>
+    <p class="day-message enter-anim">
+      Happy Chocolate Day, my sweetheart!
+      <br>
+      iss baar humne phot liya nhi. to yehi tha.
+      <br>
+      milne se bht sara choclate dilaung 
+      ya aap bolo to choclate ki jagah momos bhi dila skta hu.
+    </p>
+    <div class="day-image-wrap enter-anim">
+      <img src="Image/choclate.png" alt="Chocolate Day" class="day-image" onerror="this.src='https://placehold.co/500x350/6f4e37/ffffff?text=Chocolate+Day+%F0%9F%8D%AB'">
+    </div>
+    <a href="teddy.html" class="btn btn-next enter-anim">Next</a>
+  </main>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      initChocolateBoxes('chocolate-boxes');
+      initSparkles('sparkles-container');
+    });
+  </script>
+</body>
+</html>

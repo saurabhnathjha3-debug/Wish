@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello madam ji, Will You Be My Valentine? ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-proposal">
+  <div id="hearts-container"></div>
+  <main class="proposal-content">
+    <H1>Hello mam, madam ji, cutiee, baby, bachhe</H1>
+    <h1 class="proposal-title">Do you want to be my Valentine? ❤️</h1>
+    <div class="button-group">
+      <a href="page2.html" class="btn btn-yes">YES</a>
+      <button type="button" class="btn btn-no" id="btnNo">NO😪</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      initFloatingHearts('hearts-container');
+      document.getElementById('btnNo').addEventListener('click', function() {
+        alert('Please select YES 😭❤️');
+      });
+    });
+  </script>
+</body>
+</html>

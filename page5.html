@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="refresh" content="0;url=final-love.html">
+  <title>I Love You ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-final">
+  <div id="hearts-container"></div>
+  <div id="confetti-container"></div>
+  <main class="final-content">
+    <h1 class="final-title">I LOVE YOU ❤️</h1>
+    <p class="final-message">Happy Valentine's Day My Love 💕</p>
+    <div class="music-toggle-wrap">
+      <button type="button" class="btn btn-music" id="musicToggle" aria-label="Toggle music">
+        <span class="music-icon">🎵</span> <span class="music-label">Play Music</span>
+      </button>
+      <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+        <source src="music.ogg" type="audio/ogg">
+      </audio>
+    </div>
+  </main>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      initFloatingHearts('hearts-container');
+      initConfetti('confetti-container');
+      initMusicToggle();
+    });
+  </script>
+</body>
+</html>

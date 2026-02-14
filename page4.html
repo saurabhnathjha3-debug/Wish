@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Notes 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-notes">
+  <div id="hearts-container"></div>
+  <main class="notes-content">
+    <h2 class="notes-title">Sweet Notes 💌</h2>
+    <div class="notes-grid">
+      <blockquote class="note-card">
+        <span class="quote-icon">"</span>
+        <p>Mai apse bht pyar krta hu aur hmesha krta rahunga.</p>
+      </blockquote>
+      <blockquote class="note-card">
+        <span class="quote-icon">"</span>
+        <p>Mai apko bht manta hu aur manta rahunga hmesha.</p>
+      </blockquote>
+      <blockquote class="note-card">
+        <span class="quote-icon">"</span>
+        <p>I am all yours. mai sirf aapka hi hu.</p>
+      </blockquote>
+    </div>
+    <div class="notes-image-wrap">
+      <img src="Image/notes.jpg" alt="Us" class="notes-image" onerror="this.src='https://placehold.co/400x300/f8b4c4/ffffff?text=You+%26+Me'">
+    </div>
+    <a href="rose.html" class="btn btn-next">Next</a>
+  </main>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      initFloatingHearts('hearts-container');
+    });
+  </script>
+</body>
+</html>
